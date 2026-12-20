@@ -19,6 +19,6 @@ desktop.ini
 *.bak
 *~
 
-# Node modules (si se añaden en el futuro)
+# Dependencias y build
 node_modules/
-package-lock.json
+dist/

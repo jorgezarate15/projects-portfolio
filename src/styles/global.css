@@ -1,0 +1,41 @@
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+a {
+  color: var(--color-primary);
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.container {
+  width: min(
+    calc(100% - var(--container-gutter) - var(--container-gutter)),
+    var(--container-max)
+  );
+  margin-inline: auto;
+}
+
+.surface-dark {
+  --color-focus: var(--color-accent);
+
+  background-color: var(--color-surface-dark);
+  color: var(--color-text-on-dark);
+}
+
+.surface-dark a {
+  color: var(--color-text-on-dark);
+}
+
+.surface-dark a:hover {
+  color: var(--color-accent);
+}
