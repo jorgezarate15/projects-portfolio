@@ -1,0 +1,86 @@
+:root {
+  color-scheme: light;
+
+  /* Color base */
+  --color-blue-deep: #050a3a;
+  --color-blue-dark: #001bb7;
+  --color-blue: #0046ff;
+  --color-orange: #ff8040;
+  --color-beige: #f5efd0;
+  --color-white: #ffffff;
+  --color-off-white: #fffdf7;
+
+  /* Color semántico */
+  --color-background: var(--color-beige);
+  --color-surface: var(--color-off-white);
+  --color-surface-dark: var(--color-blue-deep);
+  --color-text: var(--color-blue-deep);
+  --color-text-muted: #41465f;
+  --color-text-on-dark: var(--color-off-white);
+  --color-text-on-dark-muted: #c5c9dc;
+  --color-primary: var(--color-blue);
+  --color-primary-hover: var(--color-blue-dark);
+  --color-on-primary: var(--color-white);
+  --color-accent: var(--color-orange);
+  --color-on-accent: var(--color-blue-deep);
+  --color-border: #6f6b5b;
+  --color-focus: var(--color-blue);
+
+  /* Tipografía */
+  --font-family-sans: 'Poppins', Arial, Helvetica, sans-serif;
+  --font-family-display: var(--font-family-sans);
+  --font-family-tech: 'Press Start 2P', monospace;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  --font-size-3xl: clamp(2rem, 1.5rem + 2vw, 3rem);
+  --line-height-tight: 1.15;
+  --line-height-snug: 1.35;
+  --line-height-normal: 1.6;
+  --line-height-relaxed: 1.75;
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-wide: 0.08em;
+
+  /* Espaciado: 1 unidad equivale a 4 px */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Forma y layout */
+  --container-max: 75rem;
+  --container-gutter: clamp(var(--space-4), 4vw, var(--space-8));
+  --section-space: clamp(var(--space-16), 8vw, var(--space-24));
+  --header-height: 5rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 999rem;
+  --shadow-sm: 0 1px 2px rgb(5 10 58 / 8%);
+  --shadow-md: 0 8px 24px rgb(5 10 58 / 10%);
+
+  /* Movimiento y foco */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 3px;
+  --z-index-header: 100;
+  --z-index-skip-link: 1000;
+}

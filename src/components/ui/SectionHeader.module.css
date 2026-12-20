@@ -1,0 +1,41 @@
+.header {
+  max-width: 46rem;
+  margin-bottom: var(--space-10);
+}
+
+.center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.eyebrow {
+  margin-bottom: var(--space-3);
+  color: var(--color-blue-dark);
+}
+
+.title {
+  color: var(--color-blue-deep);
+}
+
+.description {
+  max-width: 65ch;
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+  line-height: var(--line-height-relaxed);
+}
+
+.center .description {
+  margin-inline: auto;
+}
+
+.onDark .eyebrow {
+  color: var(--color-accent);
+}
+
+.onDark .title {
+  color: var(--color-text-on-dark);
+}
+
+.onDark .description {
+  color: var(--color-text-on-dark-muted);
+}

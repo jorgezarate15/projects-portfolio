@@ -1,638 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio de Jorge David Zarate Martinez, desarrollador de software especializado en aplicaciones web y moviles, enfocado en productos rapidos, escalables y visualmente pulidos.">
-    <meta name="author" content="Jorge David Zarate Martinez">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://jorgezarate.dev/">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portafolio de Jorge David Zarate Martinez, Desarrollador Full Stack Junior, con formación en Tecnología en Desarrollo de Software en Uniagustiniana."
+    />
+    <meta name="author" content="Jorge David Zarate Martinez" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://jorgezarate.dev/" />
 
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="es_CO">
-    <meta property="og:title" content="Jorge Zarate | Desarrollador de Software">
-    <meta property="og:description" content="Portafolio profesional con proyectos, habilidades, certificaciones y experiencia en desarrollo web y movil.">
-    <meta property="og:url" content="https://jorgezarate.dev/">
-    <meta property="og:site_name" content="Portafolio de Jorge Zarate">
-    <meta property="og:image" content="https://jorgezarate.dev/assets/images/Logo.png">
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:title" content="Jorge Zarate | Desarrollador Full Stack Junior" />
+    <meta
+      property="og:description"
+      content="Portafolio de Jorge David Zarate Martinez, Desarrollador Full Stack Junior, con formación en Tecnología en Desarrollo de Software en Uniagustiniana."
+    />
+    <meta property="og:url" content="https://jorgezarate.dev/" />
+    <meta property="og:site_name" content="Portafolio de Jorge Zarate" />
+    <meta property="og:image" content="https://jorgezarate.dev/assets/images/Logo.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="500" />
+    <meta property="og:image:height" content="500" />
+    <meta property="og:image:alt" content="Logotipo de Jorge Zarate" />
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Jorge Zarate | Desarrollador de Software">
-    <meta name="twitter:description" content="Portafolio profesional con proyectos, habilidades, certificaciones y experiencia en desarrollo web y movil.">
-    <meta name="twitter:image" content="https://jorgezarate.dev/assets/images/Logo.png">
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jorge Zarate | Desarrollador Full Stack Junior" />
+    <meta
+      name="twitter:description"
+      content="Portafolio de Jorge David Zarate Martinez, Desarrollador Full Stack Junior, con formación en Tecnología en Desarrollo de Software en Uniagustiniana."
+    />
+    <meta name="twitter:image" content="https://jorgezarate.dev/assets/images/Logo.png" />
+    <meta name="twitter:image:alt" content="Logotipo de Jorge Zarate" />
 
-    <!-- CSS Modular -->
-    <link rel="stylesheet" href="css/variables.css">
-    <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/home.css">
-    <link rel="stylesheet" href="css/about.css">
-    <link rel="stylesheet" href="css/skills.css">
-    <link rel="stylesheet" href="css/certificates.css">
-    <link rel="stylesheet" href="css/projects.css">
-    <link rel="stylesheet" href="css/contact.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@700&display=swap" rel="stylesheet">
-    <link rel="icon" href="assets/images/Logo.png" type="image/png">
-        <title>Jorge Zarate | Desarrollador de Software</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jorge David Zarate Martinez",
+        "alternateName": "Jorge Zarate",
+        "url": "https://jorgezarate.dev/",
+        "jobTitle": "Desarrollador Full Stack Junior",
+        "sameAs": [
+          "https://github.com/jorgezarate15",
+          "https://www.linkedin.com/in/jorge-david-z%C3%A1rate-martinez-45746b266"
+        ],
+        "knowsAbout": [
+          "Java",
+          "Python",
+          "C++",
+          "React",
+          "Angular",
+          "Node.js",
+          "Spring Boot",
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "Git",
+          "GitHub",
+          "OpenCode"
+        ]
+      }
+    </script>
 
-        <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "name": "Jorge David Zarate Martinez",
-            "url": "https://jorgezarate.dev/",
-            "jobTitle": "Desarrollador de Software",
-            "sameAs": [
-                "https://github.com/jorgezarate15",
-                "https://www.linkedin.com/in/jorge-david-z%C3%A1rate-martinez-45746b266",
-                "https://www.youtube.com/@ジJorge"
-            ]
-        }
-        </script>
-</head>
-<body>
-    <!-----------------Header Section-------------->
-    <div class="header">
-        <!-- Logo -->
-        <div class="logo">Jorge</div>
-
-        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <!-- Navigation -->
-        <div class="navegacion" id="mainNav">
-            <nav aria-label="Navegación principal">
-                <ul>
-                    <li><a href="#home">Inicio</a></li>
-                    <li><a href="#about">Sobre Mí</a></li>
-                    <li><a href="#Skills">Habilidades</a></li>
-                    <li><a href="#certificates">Certificados</a></li>
-                    <li><a href="#projects">Proyectos</a></li>
-                    <li><a href="#contact">Contacto</a></li>
-                </ul>
-            </nav>
-        </div>
-    </div>
-    <!------------------End Header Section--------------->
-
-    <!------------------Main Content Section--------------->
-    <main>
-
-        <!--------------Home Section--------------->
-        <section id="home">
-            <div class="inicio">
-
-                <!-- Foto de inicio y presentación -->
-                <div class="Foto-inicio">
-                    <img src="assets/images/Dev-Gor.png" alt="Ilustracion de Jorge desarrollador de software" >
-                </div>
-
-                <!-- Presentación -->
-                <div class="Presentacion-Inicio">
-                    <h2>Hola soy Jorge desarrollador de software</h2>
-                    <p> Desarrollador de software especializado en aplicaciones web y móviles.</p>
-                    <div class="home-actions">
-                        <a class="btn-primary" href="#projects">Ver proyectos</a>
-                        <a class="btn-ghost" href="https://www.linkedin.com/in/jorge-david-z%C3%A1rate-martinez-45746b266" target="_blank" rel="noopener noreferrer">Ver CV en LinkedIn</a>
-                    </div>
-                    <p class="home-availability">Disponible para vacantes full-time y proyectos freelance.</p>
-                    <div class="perfil">
-                        <div class="profile-card">
-                            <div class="profile-header">
-                                <div class="profile-avatar">J</div>
-                                <div class="profile-info">
-                                    <h4>Jorge</h4>
-                                    <p>Desarrollador de Software</p>
-                                    <div class="social-links">
-                                        <a id="GitHub-home" href="https://github.com/jorgezarate15" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub de Jorge en una nueva pestaña">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></svg>
-                                        </a>
-                                        <a id="LinkedIn-home" href="https://www.linkedin.com/in/jorge-david-zárate-martinez-45746b266" target="_blank" rel="noopener noreferrer" aria-label="Abrir LinkedIn de Jorge en una nueva pestaña">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 2a5 5 0 0 1 5 5v10a5 5 0 0 1 -5 5h-10a5 5 0 0 1 -5 -5v-10a5 5 0 0 1 5 -5zm-9 8a1 1 0 0 0 -1 1v5a1 1 0 0 0 2 0v-5a1 1 0 0 0 -1 -1m6 0a3 3 0 0 0 -1.168 .236l-.125 .057a1 1 0 0 0 -1.707 .707v5a1 1 0 0 0 2 0v-3a1 1 0 0 1 2 0v3a1 1 0 0 0 2 0v-3a3 3 0 0 0 -3 -3m-6 -3a1 1 0 0 0 -.993 .883l-.007 .127a1 1 0 0 0 1.993 .117l.007 -.127a1 1 0 0 0 -1 -1" /></svg>
-                                        </a>
-                                        <a id="Youtube-home" href="https://www.youtube.com/@ジJorge" target="_blank" rel="noopener noreferrer" aria-label="Abrir canal de YouTube de Jorge en una nueva pestaña">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18 3a5 5 0 0 1 5 5v8a5 5 0 0 1 -5 5h-12a5 5 0 0 1 -5 -5v-8a5 5 0 0 1 5 -5zm-9 6v6a1 1 0 0 0 1.514 .857l5 -3a1 1 0 0 0 0 -1.714l-5 -3a1 1 0 0 0 -1.514 .857z" /></svg>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-        <!------------------End Home Section ---------------->
-
-
-        <!------------------About Section ---------------->
-        <section id="about">
-            <div class="about-container">
-                <div class="about-grid">
-
-                    <div class="about-card about-main">
-                        <span class="about-kicker">Sobre mí</span>
-                        <h2>Creo productos digitales con intención</h2>
-                        <p>Soy un desarrollador de software que combina diseño, código y negocio para entregar experiencias web y móviles claras, rápidas y fáciles de mantener.</p>
-
-                        <div class="about-pills">
-                            <span class="pill">Frontend</span>
-                            <span class="pill">Backend</span>
-                            <span class="pill">Móvil</span>
-                            <span class="pill">Cloud</span>
-                        </div>
-
-                        <div class="about-list">
-                            <div class="about-item">
-                                <span class="dot"></span>
-                                <div>
-                                    <h4>Enfoque en producto</h4>
-                                    <p>UI limpias, rendimiento, accesibilidad y métricas de negocio.</p>
-                                </div>
-                            </div>
-                            <div class="about-item">
-                                <span class="dot"></span>
-                                <div>
-                                    <h4>Arquitecturas sólidas</h4>
-                                    <p>APIs claras, componentes reutilizables y despliegues confiables.</p>
-                                </div>
-                            </div>
-                            <div class="about-item">
-                                <span class="dot"></span>
-                                <div>
-                                    <h4>Trabajo en equipo</h4>
-                                    <p>Documentación, feedback continuo y entrega iterativa.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="about-actions">
-                            <a class="btn-primary" href="https://github.com/jorgezarate15" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
-                            <a class="btn-ghost" href="https://www.linkedin.com/in/jorge-david-zárate-martinez-45746b266" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        </div>
-                    </div>
-
-                    <div class="about-card about-side">
-                        <div class="about-photo-wrap">
-                            <div class="about-photo">
-                                <img src="assets/images/Yo.jpeg" alt="Foto de Jorge">
-                            </div>
-                            <div class="about-photo-glow"></div>
-                        </div>
-
-                        <div class="about-stats">
-                            <div class="stat">
-                                <h3>Front-end</h3>
-                                <p>SPAs, SSR y diseño de interacción.</p>
-                            </div>
-                            <div class="stat">
-                                <h3>Back-end</h3>
-                                <p>APIs REST, auth y bases de datos.</p>
-                            </div>
-                            <div class="stat">
-                                <h3>Entrega</h3>
-                                <p>CI/CD, testing y monitoreo.</p>
-                            </div>
-                        </div>
-
-                        <div class="about-tech">
-                            <p class="tech-label">Stack favorito</p>
-                            <div class="about-pills compact">
-                                <span class="pill">React</span>
-                                <span class="pill">Node.js</span>
-                                <span class="pill">Python</span>
-                                <span class="pill">Git</span>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-        <!-- End About Section -->
-
-        <!--------------- Skills Section ------------------------->
-        <section id="Skills">
-            <div class="Habilidades">
-                <h2>Habilidades</h2>
-
-                <div class="carousel-container">
-                    <button class="carousel-btn prev" id="prevBtn" aria-label="Anterior">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="15 18 9 12 15 6"></polyline>
-                        </svg>
-                    </button>
-
-                    <div class="carousel-wrapper">
-                        <div class="carousel-track" id="carouselTrack">
-                            <div class="skill-item">
-                                <img src="assets/icons/html.png" alt="HTML5">
-                                <p>HTML5</p>
-                            </div>
-
-                            <div class="skill-item">
-                                <img src="assets/icons/css.png" alt="CSS3">
-                                <p>CSS3</p>
-                            </div>
-
-                            <div class="skill-item">
-                                <img src="assets/icons/javascript.webp" alt="JavaScript">
-                                <p>JavaScript</p>
-                            </div>
-
-                            <div class="skill-item">
-                                <img src="assets/icons/Tailwind.png" alt="Tailwind CSS">
-                                <p>Tailwind CSS</p>
-                            </div>
-
-                            <div class="skill-item">
-                                <img src="assets/icons/astro.png" alt="Astro">
-                                <p>Astro</p>
-                            </div>
-
-                            <div class="skill-item">
-                                <img src="assets/icons/react.png" alt="React">
-                                <p>React</p>
-                            </div>
-
-                            <div class="skill-item">
-                                <img src="assets/icons/node.webp" alt="Node.js">
-                                <p>Node.js</p>
-                            </div>                    
-
-                            <div class="skill-item">
-                                <img src="assets/icons/python.png" alt="Python">
-                                <p>Python</p>
-                            </div>
-
-                            <div class="skill-item">
-                                <img src="assets/icons/git.svg" alt="Git">
-                                <p>Git</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <button class="carousel-btn next" id="nextBtn" aria-label="Siguiente">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="9 18 15 12 9 6"></polyline>
-                        </svg>
-                    </button>
-                </div>
-
-                <div class="carousel-indicators" id="carouselIndicators"></div>
-            </div>
-        </section>
-        <!------------------End Skills Section ---------------->
-
-        <!------------------Certificates Section ------------------>
-        <section id="certificates">
-            <div class="certificates-wrapper">
-                <div class="certificates-header">
-                    <span class="section-kicker">Formación</span>
-                    <h2>Aprendo en serio, certifico lo que construyo</h2>
-                    <p>Mi formación combina front-end, back-end y automatización para crear productos completos. Cada credencial respalda habilidades aplicadas en proyectos reales.</p>
-                    <div class="certificates-summary" aria-label="Resumen de certificaciones">
-                        <span class="summary-pill">03 credenciales activas</span>
-                        <span class="summary-pill">Ruta fullstack 2025-2026</span>
-                        <span class="summary-pill">Portafolio + certificación</span>
-                    </div>
-                </div>
-
-                <aside class="formation-spotlight" aria-label="Resumen de ruta de formación">
-                    <p class="formation-kicker">Ruta de aprendizaje</p>
-                    <h3>De fundamentos a entrega profesional</h3>
-                    <p>Cada módulo se enfoca en habilidades que uso en productos reales: arquitectura, rendimiento, testing y experiencia de usuario.</p>
-                    <ul class="formation-list">
-                        <li><span>01</span>Interfaces modernas con JavaScript y React</li>
-                        <li><span>02</span>APIs robustas con Node.js y buenas prácticas</li>
-                        <li><span>03</span>Automatización con Python para flujos reales</li>
-                    </ul>
-                </aside>
-
-                <div class="certificates-grid">
-                    <article class="certificate-card">
-                        <div class="certificate-strip">
-                            <span>Front-end</span>
-                            <span>Nivel avanzado</span>
-                        </div>
-                        <div class="certificate-top">
-                            <div class="certificate-badge">
-                                <img src="assets/icons/javascript.webp" alt="Logo JavaScript">
-                            </div>
-                            <div class="certificate-meta">
-                                <span class="certificate-platform">OpenJS / Academia Web</span>
-                                <h3>JavaScript moderno y patrones de desarrollo</h3>
-                            </div>
-                        </div>
-                        <p class="certificate-desc">Dominio de ES6+, asincronía, consumo de APIs y organización modular para aplicaciones front-end mantenibles.</p>
-                        <div class="certificate-tags">
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">APIs</span>
-                            <span class="tag">Arquitectura</span>
-                        </div>
-                        <div class="certificate-footer">
-                            <span class="certificate-date">Emitido: 2025</span>
-                            <span class="certificate-code">ID: JS-ADV-2501</span>
-                        </div>
-                        <div class="certificate-actions">
-                            <a class="btn-primary" href="https://www.linkedin.com/in/jorge-david-z%C3%A1rate-martinez-45746b266/details/certifications/" target="_blank" rel="noopener noreferrer">Ver credencial</a>
-                        </div>
-                    </article>
-
-                    <article class="certificate-card">
-                        <div class="certificate-strip">
-                            <span>Back-end</span>
-                            <span>Nivel intermedio+</span>
-                        </div>
-                        <div class="certificate-top">
-                            <div class="certificate-badge">
-                                <img src="assets/icons/node.webp" alt="Logo Node.js">
-                            </div>
-                            <div class="certificate-meta">
-                                <span class="certificate-platform">Node School</span>
-                                <h3>Back-end con Node.js y servicios REST</h3>
-                            </div>
-                        </div>
-                        <p class="certificate-desc">Construcción de APIs con buenas prácticas de seguridad, validación de datos y documentación para equipos.</p>
-                        <div class="certificate-tags">
-                            <span class="tag">Node.js</span>
-                            <span class="tag">REST</span>
-                            <span class="tag">Testing</span>
-                        </div>
-                        <div class="certificate-footer">
-                            <span class="certificate-date">Emitido: 2025</span>
-                            <span class="certificate-code">ID: NODE-REST-2514</span>
-                        </div>
-                        <div class="certificate-actions">
-                            <a class="btn-primary" href="https://www.linkedin.com/in/jorge-david-z%C3%A1rate-martinez-45746b266/details/certifications/" target="_blank" rel="noopener noreferrer">Ver credencial</a>
-                        </div>
-                    </article>
-
-                    <article class="certificate-card">
-                        <div class="certificate-strip">
-                            <span>Automatización</span>
-                            <span>Nivel productivo</span>
-                        </div>
-                        <div class="certificate-top">
-                            <div class="certificate-badge">
-                                <img src="assets/icons/python.png" alt="Logo Python">
-                            </div>
-                            <div class="certificate-meta">
-                                <span class="certificate-platform">Python Institute</span>
-                                <h3>Desarrollo con Python para soluciones productivas</h3>
-                            </div>
-                        </div>
-                        <p class="certificate-desc">Automatización, manejo de datos y fundamentos de diseño de software aplicados a productos web y procesos internos.</p>
-                        <div class="certificate-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Automatización</span>
-                            <span class="tag">Data</span>
-                        </div>
-                        <div class="certificate-footer">
-                            <span class="certificate-date">Emitido: 2026</span>
-                            <span class="certificate-code">ID: PY-PROD-2603</span>
-                        </div>
-                        <div class="certificate-actions">
-                            <a class="btn-primary" href="https://www.linkedin.com/in/jorge-david-z%C3%A1rate-martinez-45746b266/details/certifications/" target="_blank" rel="noopener noreferrer">Ver credencial</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-        <!------------------End Certificates Section ---------------->
-
-        <!------------------Projects Section ------------------>
-        <section id="projects">
-            <div class="projects-wrapper">
-                <div class="projects-header">
-                    <span class="section-kicker">Proyectos</span>
-                    <h2>Productos que he construido</h2>
-                    <p>Casos de estudio con contexto real: objetivo, solución técnica y resultado esperado de cada producto.</p>
-                </div>
-
-                <div class="projects-proof" aria-label="Resultados y prueba social">
-                    <div class="proof-stats">
-                        <article class="proof-card">
-                            <p class="proof-value">+12</p>
-                            <p class="proof-label">Proyectos web y API entregados</p>
-                        </article>
-                        <article class="proof-card">
-                            <p class="proof-value">24h</p>
-                            <p class="proof-label">Tiempo promedio de respuesta</p>
-                        </article>
-                        <article class="proof-card">
-                            <p class="proof-value">99%</p>
-                            <p class="proof-label">Enfoque en performance y UX</p>
-                        </article>
-                    </div>
-
-                    <aside class="proof-quote" aria-label="Testimonio">
-                        <p class="quote-kicker">Feedback real</p>
-                        <blockquote>
-                            "Jorge traduce ideas de negocio en productos claros y rapidos, con un proceso de trabajo ordenado y excelente comunicacion tecnica."
-                        </blockquote>
-                        <p class="quote-author">Cliente de proyecto freelance</p>
-                    </aside>
-                </div>
-
-                <div class="projects-grid">
-                    <article class="project-card">
-                        <div class="project-thumb gradient-1">
-                            <div class="project-pill">Web</div>
-                            <p class="project-name">Landing fintech</p>
-                        </div>
-                        <div class="project-body">
-                            <p class="project-meta"><strong>Rol:</strong> Front-end developer | <strong>Estado:</strong> Publicado</p>
-                            <p class="project-desc">Landing page enfocada en conversión con layout responsivo y métricas de marketing integradas.</p>
-                            <ul class="project-highlights">
-                                <li>Arquitectura modular en HTML, CSS y JavaScript vanilla.</li>
-                                <li>Diseño orientado a conversion con rendimiento optimizado.</li>
-                                <li>Navegacion clara por secciones y foco en legibilidad.</li>
-                            </ul>
-                            <div class="project-tags">
-                                <span class="tag">Astro</span>
-                                <span class="tag">Tailwind</span>
-                                <span class="tag">A/B testing</span>
-                            </div>
-                            <div class="project-actions">
-                                <a class="btn-primary" href="https://jorgezarate15.github.io/projects-portfolio/" target="_blank" rel="noopener noreferrer">Demo en vivo</a>
-                                <a class="btn-ghost" href="https://github.com/jorgezarate15/projects-portfolio" target="_blank" rel="noopener noreferrer">Repositorio</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-thumb gradient-2">
-                            <div class="project-pill">App</div>
-                            <p class="project-name">Panel de ventas</p>
-                        </div>
-                        <div class="project-body">
-                            <p class="project-meta"><strong>Rol:</strong> Fullstack developer | <strong>Estado:</strong> Caso privado</p>
-                            <p class="project-desc">Dashboard con autenticación y gráficos en tiempo real para monitorear KPIs de negocio.</p>
-                            <ul class="project-highlights">
-                                <li>Autenticacion segura para proteger paneles internos.</li>
-                                <li>Visualizacion de KPIs en tiempo real para decisiones rapidas.</li>
-                                <li>Componentes reutilizables para escalar nuevos modulos.</li>
-                            </ul>
-                            <div class="project-tags">
-                                <span class="tag">React</span>
-                                <span class="tag">Node.js</span>
-                                <span class="tag">Charts</span>
-                            </div>
-                            <div class="project-actions">
-                                <a class="btn-primary" href="mailto:jorgedavidzaratemartinez15@gmail.com?subject=Solicito%20demo%20del%20Panel%20de%20ventas" >Solicitar demo</a>
-                                <a class="btn-ghost" href="https://github.com/jorgezarate15" target="_blank" rel="noopener noreferrer">Perfil GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-thumb gradient-3">
-                            <div class="project-pill">API</div>
-                            <p class="project-name">API de tareas</p>
-                        </div>
-                        <div class="project-body">
-                            <p class="project-meta"><strong>Rol:</strong> Back-end developer | <strong>Estado:</strong> En iteracion</p>
-                            <p class="project-desc">Servicio REST con documentación y tests automatizados para gestionar tareas colaborativas.</p>
-                            <ul class="project-highlights">
-                                <li>Endpoints REST versionados y documentados para integracion rapida.</li>
-                                <li>Pruebas automatizadas para garantizar estabilidad en releases.</li>
-                                <li>Modelo de datos preparado para trabajo colaborativo.</li>
-                            </ul>
-                            <div class="project-tags">
-                                <span class="tag">Node.js</span>
-                                <span class="tag">Express</span>
-                                <span class="tag">PostgreSQL</span>
-                            </div>
-                            <div class="project-actions">
-                                <a class="btn-primary" href="mailto:jorgedavidzaratemartinez15@gmail.com?subject=Solicito%20informacion%20de%20la%20API%20de%20tareas">Ver caso</a>
-                                <a class="btn-ghost" href="https://github.com/jorgezarate15" target="_blank" rel="noopener noreferrer">Perfil GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-        <!------------------End Projects Section ---------------->
-
-        <!------------------Contact Section ------------------>
-        <section id="contact">
-            <div class="contact-wrapper">
-                <div class="contact-card">
-                    <span class="section-kicker">Contacto</span>
-                    <div class="contact-layout">
-                        <div class="contact-main">
-                            <div class="contact-head">
-                                <h2>Construyamos algo increíble</h2>
-                                <span class="status-pill">Disponible para proyectos</span>
-                            </div>
-                            <p class="contact-intro">Cuéntame sobre tu producto, un MVP o la vacante que buscas cubrir. Te respondo en menos de 24 horas con una propuesta clara.</p>
-
-                            <div class="contact-links">
-                                <a class="contact-link" href="mailto:jorgedavidzaratemartinez15@gmail.com">
-                                    <span class="contact-icon">@</span>
-                                    <div>
-                                        <p class="contact-label">Email</p>
-                                        <p class="contact-value">jorgedavidzaratemartinez15@gmail.com</p>
-                                    </div>
-                                </a>
-                                <a class="contact-link" href="https://www.linkedin.com/in/jorge-david-z%C3%A1rate-martinez-45746b266" target="_blank" rel="noopener noreferrer">
-                                    <span class="contact-icon">in</span>
-                                    <div>
-                                        <p class="contact-label">LinkedIn</p>
-                                        <p class="contact-value">/jorge-david-zárate-martinez</p>
-                                    </div>
-                                </a>
-                                <a class="contact-link" href="https://github.com/jorgezarate15" target="_blank" rel="noopener noreferrer">
-                                    <span class="contact-icon">GH</span>
-                                    <div>
-                                        <p class="contact-label">GitHub</p>
-                                        <p class="contact-value">@jorgezarate15</p>
-                                    </div>
-                                </a>
-                            </div>
-
-                            <div class="contact-actions">
-                                <a class="btn-primary" href="mailto:jorgedavidzaratemartinez15@gmail.com?subject=Hola%20Jorge">Escríbeme</a>
-                                <a class="btn-ghost" href="https://www.linkedin.com/in/jorge-david-z%C3%A1rate-martinez-45746b266" target="_blank" rel="noopener noreferrer">Agenda una charla</a>
-                            </div>
-                        </div>
-
-                        <aside class="contact-side" aria-label="Datos de contacto">
-                            <div class="contact-spotlight">
-                                <p class="spotlight-kicker">Colaboración</p>
-                                <h3>Diseño, desarrollo y entrega con foco en resultado</h3>
-                                <p>Trabajo con equipos y clientes para lanzar productos útiles, rápidos y con una interfaz que se sienta de alto nivel.</p>
-
-                                <ul class="contact-meta">
-                                    <li class="contact-meta-item">
-                                        <span class="meta-label">Zona horaria</span>
-                                        <span class="meta-value">UTC-5 (Colombia)</span>
-                                    </li>
-                                    <li class="contact-meta-item">
-                                        <span class="meta-label">Tiempo de respuesta</span>
-                                        <span class="meta-value">Menos de 24 horas</span>
-                                    </li>
-                                    <li class="contact-meta-item">
-                                        <span class="meta-label">Modalidad</span>
-                                        <span class="meta-value">Remoto / Híbrido</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </aside>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!------------------End Contact Section ---------------->
-
-    </main>
-
-    <!------------------Footer------------------>
-    <footer class="site-footer" aria-label="Pie de pagina">
-        <div class="footer-wrapper">
-            <div class="footer-main">
-                <div class="footer-brand">
-                    <p class="footer-logo">Jorge<span>.</span></p>
-                    <p class="footer-copy">Desarrollador de software enfocado en crear experiencias web y moviles fluidas, rapidas y visualmente memorables.</p>
-                </div>
-
-                <div class="footer-block">
-                    <p class="footer-title">Secciones</p>
-                    <div class="footer-link-grid">
-                        <a class="footer-link" href="#home">Inicio</a>
-                        <a class="footer-link" href="#about">Sobre mi</a>
-                        <a class="footer-link" href="#Skills">Habilidades</a>
-                        <a class="footer-link" href="#certificates">Certificados</a>
-                        <a class="footer-link" href="#projects">Proyectos</a>
-                        <a class="footer-link" href="#contact">Contacto</a>
-                    </div>
-                </div>
-
-                <div class="footer-block">
-                    <p class="footer-title">Conecta</p>
-                    <div class="footer-link-grid">
-                        <a class="footer-link" href="mailto:jorgedavidzaratemartinez15@gmail.com">Email</a>
-                        <a class="footer-link" href="https://github.com/jorgezarate15" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <a class="footer-link" href="https://www.linkedin.com/in/jorge-david-z%C3%A1rate-martinez-45746b266" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        <a class="footer-link" href="https://www.youtube.com/@ジJorge" target="_blank" rel="noopener noreferrer">YouTube</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>&copy; 2026 Jorge Zarate. Todos los derechos reservados.</p>
-                <p class="footer-status">Hecho con HTML, CSS y JavaScript</p>
-            </div>
-        </div>
-    </footer>
-    <!------------------End Footer------------------>
-
-    <script src="js/carousel.js"></script>
-    <script src="js/nav.js"></script>
-    <script src="js/animations.js"></script>
-</body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;family=Press+Start+2P&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="/assets/optimized/images/favicon-64.png"
+      type="image/png"
+      sizes="64x64"
+    />
+    <title>Jorge Zarate | Desarrollador Full Stack Junior</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
